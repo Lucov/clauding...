@@ -1,0 +1,36 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+secrets/
+
+# Claude Code local files
+CLAUDE.local.md
+.claude/settings.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# Dependencies (uncomment when applicable)
+# node_modules/
+# __pycache__/
+# *.pyc
+# venv/
+# .venv/
+
+# Build output (uncomment when applicable)
+# dist/
+# build/
+# out/
+# *.o
+# *.so
